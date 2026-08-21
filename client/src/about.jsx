@@ -1,49 +1,47 @@
-import BBG from '../src/assets/BBG.jfif';
-import ux from '../src/assets/ux.png';
-import web from '../src/assets/web.png';
-import app from '../src/assets/app.png';
-import hire from '../src/assets/hire.jpg';
-import { Link } from 'react-router-dom';
+import BBG from '../src/assets/BBG.jfif'
+import ux from '../src/assets/ux.png'
+import web from '../src/assets/web.png'
+import app from '../src/assets/app.png'
+import hire from '../src/assets/hire.jpg'
+import { Link } from 'react-router-dom'
 import '../src/index.css'
 import '../src/about.css'
+
 export default function About() {
-     return <>
-     
-     <section id="skill">
-         
-          <span className="skillTitle">What I do</span>
-          <span className="skillDesc">I am a skilled and passionate web designer with experience in creating visually appealing and user-friendly websites. I have a strong understanding of design and a keen eye for detail. I am proficient in HTML, CSS, and JavaScript, as well as design software such as Adobe Photoshop and illustrator.</span> 
-          <div className="skillBar">
-               <img src={ux} alt="UIDesign" className="skillBarImg" />
-               <div className="skillBarText">
-               <h2>UI/UX Design</h2>
-               <p>This is a demo text, you can write your own content here.</p>
-               </div>
-
+  return (
+    <>
+      <section id="skill">
+        <span className="skillTitle">What I do</span>
+        <span className="skillDesc">
+          I'm Lianghan Jiang, a full-stack web developer and COMP229 student. I build
+          MERN-stack applications end to end — React front ends, Express/Node APIs,
+          MongoDB data models, JWT authentication, and automated tests (Jest, React
+          Testing Library, Cypress) — then deploy them to the cloud.
+        </span>
+        <div className="skillBar">
+          <img src={ux} alt="UI Design" className="skillBarImg" />
+          <div className="skillBarText">
+            <h2>Frontend Development</h2>
+            <p>React, React Router, controlled forms with real state management, and responsive UI.</p>
           </div>
-          
-          <div className="skillBar">
-               <img src={web} alt="WebDesign" className="skillBarImg" />
-               <div className="skillBarText">
-               <h2>Web Design</h2>
-               <p>This text can be changed while making production ready website.</p>
-               </div>
+        </div>
 
+        <div className="skillBar">
+          <img src={web} alt="Web Design" className="skillBarImg" />
+          <div className="skillBarText">
+            <h2>Backend & APIs</h2>
+            <p>Node.js/Express REST APIs, MongoDB with Mongoose, JWT-based authentication and role-based access control.</p>
           </div>
+        </div>
 
-          <div className="skillBar">
-               <img src={app} alt="AppDesign" className="skillBarImg" />
-               <div className="skillBarText">
-               <h2>App Design</h2>
-               <p>You can write text related to mobile app development.</p>
-               </div>
-
+        <div className="skillBar">
+          <img src={app} alt="App Design" className="skillBarImg" />
+          <div className="skillBarText">
+            <h2>Testing & Deployment</h2>
+            <p>Unit and end-to-end testing, CI/CD pipelines, and deploying full-stack apps to Render/Netlify/MongoDB Atlas.</p>
           </div>
-          
-                  
-     </section>
-    
-
-     </>
-    }
-    
+        </div>
+      </section>
+    </>
+  )
+}
